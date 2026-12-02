@@ -4,17 +4,17 @@
 Frontend engineer with 5+ years of experience building products across fintech, healthcare, and other technology environments. I own product delivery decisions and collaborate across product and engineering to turn customer needs and business goals into seamless digital experiences.
 MBA candidate at ESMT Berlin, strengthening experience across strategy, innovation, leadership, and general management. Building additional skills in customer analytics and product management to enhance decision-making.
 
-Working majorly with:
+##### ⚡ Working majorly with:
 • JavaScript, TypeScript, React.js, Next.js, Nodejs, Vue.js, jQuery.
-• Nodejs, Express.
-• Tailwind CSS, SCSS.
+• Nodejs, Express, MongoDB..
+• Tailwind CSS, SCSS..
 • Semantic HTML, Web Accessibility.
 
-Product & Collaboration:
+##### Product & Collaboration:
 • Product Management,UX Research.
-• Figma, Jira, Linear.
+• Figma, Jira, Linear, Notion, Asana..
 
-Familiar with:
+##### Familiar with:
 • Solidity, ether.js, web3.js, Angular, WordPress (Elementor, WP Baker).
 
 
