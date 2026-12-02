@@ -1,19 +1,25 @@
 ### Hi there 👋 I am Okiemute Gold!
-##### ⚡ Software Developer | Blockchain | PM
+##### ⚡ Software Engineer | Product manager
 
-I'm a skilled Frontend Developer with over 4 years of professional experience working with JavaScript, JS libraries, and frameworks to create efficient, scalable, and user-friendly solutions that solve real-world problems.
+Frontend engineer with 5+ years of experience building products across fintech, healthcare, and other technology environments. I own product delivery decisions and collaborate across product and engineering to turn customer needs and business goals into seamless digital experiences.
+MBA candidate at ESMT Berlin, strengthening experience across strategy, innovation, leadership, and general management. Building additional skills in customer analytics and product management to enhance decision-making.
 
-Experienced with:
-• JavaScript, TypeScript, jQuery, Vue.js, React.js and Redux, Next.js, Nodejs, and Firebase.
-• HTML, CSS3, Sass, Tailwind CSS, Bootstrap, MD, AntD...
-• Mobile-friendly and Responsive Designs, Semantic HTML, Web Accessibility, Performance Optimization, Product Management, and UX Research.
+Working majorly with:
+• JavaScript, TypeScript, React.js, Next.js, Nodejs, Vue.js, jQuery.
+• Nodejs, Express.
+• Tailwind CSS, SCSS.
+• Semantic HTML, Web Accessibility.
 
-Also familiar with:
-• Solidity, ether.js, web3.js, Angular, Nuxt, Firebase, WordPress (Elementor, WP Baker...), ThreeJS, and Webflow.
+Product & Collaboration:
+• Product Management,UX Research.
+• Figma, Jira, Linear.
+
+Familiar with:
+• Solidity, ether.js, web3.js, Angular, WordPress (Elementor, WP Baker).
 
 
 ##### ⚡ Contacts:
-<a href="mailto:goldokiemute1@gmail.com">Gmail</a>, <a href="https://www.linkedin.com/in/okiemute-gold">LinkedIn</a>, <a href="https://twitter.com/okiemute_gold">Twitter</a>, <a href="https://stackoverflow.com/users/14235396/okiemute-gold">Stackoverflow</a>,
+<a href="mailto:goldokiemute1@gmail.com">Gmail</a>, <a href="https://www.linkedin.com/in/okiemute-gold">LinkedIn</a>, <a href="https://okiemutegold.vercel.app">Portfolio</a>, <a href="https://stackoverflow.com/users/14235396/okiemute-gold">Stackoverflow</a>,
 
 -------
 ![Stack Exchange reputation](https://img.shields.io/stackexchange/stackoverflow/r/14235396)
@@ -28,6 +34,7 @@ Also familiar with:
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=OkiemuteGold&hide=java,html,css&theme=radical)](https://github.com/anuraghazra/github-readme-stats)   [![Okiemute's GitHub stats](https://github-readme-stats.vercel.app/api?username=OkiemuteGold&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
+<!--
 -------
 ### 🧰 Tools/Technologies
 #### Vanilla
@@ -35,7 +42,8 @@ Also familiar with:
 
 -------
 #### Frontend Libraries/Frameworks
-<img src="https://cdn.worldvectorlogo.com/logos/bootstrap-4.svg" alt="Bootstrap" width="40" height="40" title="Bootstrap">   <!-- <img src="https://cdn.worldvectorlogo.com/logos/tailwind-css-2.svg" alt="Tailwind CSS" width="40" height="40" title="Tailwind CSS"> -->    <img src="https://cdn.worldvectorlogo.com/logos/jquery.svg" alt="jQuery" width="40" height="40" title="jQuery">   <img src="https://cdn.worldvectorlogo.com/logos/vue-js-1.svg" alt="Vuejs" width="40" height="40" title="Vuejs">   <img src="https://cdn.worldvectorlogo.com/logos/sass-1.svg" alt="Sass" width="40" height="40" title="Sass">
+<img src="https://cdn.worldvectorlogo.com/logos/bootstrap-4.svg" alt="Bootstrap" width="40" height="40" title="Bootstrap">   <img src="https://cdn.worldvectorlogo.com/logos/tailwind-css-2.svg" alt="Tailwind CSS" width="40" height="40" title="Tailwind CSS">   <img src="https://cdn.worldvectorlogo.com/logos/jquery.svg" alt="jQuery" width="40" height="40" title="jQuery">   <img src="https://cdn.worldvectorlogo.com/logos/vue-js-1.svg" alt="Vuejs" width="40" height="40" title="Vuejs">   <img src="https://cdn.worldvectorlogo.com/logos/sass-1.svg" alt="Sass" width="40" height="40" title="Sass">
+-->
 
 <!-- #### Backend -->
 <!-- <img src="https://cdn.worldvectorlogo.com/logos/nodejs.svg" alt="Nodejs" width="40" height="40" title="Nodejs"> -->
